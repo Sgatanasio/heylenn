@@ -2704,7 +2704,7 @@
 						},
 						{
 							"id": "enfermeria-cuidados-nutricionales-en-enfermeria",
-							"code": "100006",
+							"code": "144000",
 							"name": "Cuidados Nutricionales en Enfermería",
 							"yearOfStudy": 1
 						},
@@ -6423,6 +6423,30 @@
 							"yearOfStudy": 3
 						},
 						{
+							"id": "estudios-ingleses-literatura-contemporanea-reino-unido-e-irlanda",
+							"code": "269001",
+							"name": "Literatura Contemporánea: Reino Unido e Irlanda",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "estudios-ingleses-etica-y-filosofia-politica-en-los-paises-de-habla-inglesa",
+							"code": "269002",
+							"name": "Ética y Filosofía Política en los Países de Habla Inglesa",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "estudios-ingleses-modelos-culturales-en-lengua-inglesa-aplicaciones-para-corpus-y-ensenanza-de-lenguas",
+							"code": "269003",
+							"name": "Modelos Culturales en Lengua Inglesa: Aplicaciones para Corpus y Enseñanza de Lenguas",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "estudios-ingleses-literatura-contemporanea-y-postcolonial-en-lengua-inglesa-america-y-africa",
+							"code": "269004",
+							"name": "Literatura Contemporánea y Postcolonial en Lengua Inglesa: América y África",
+							"yearOfStudy": 3
+						},
+						{
 							"id": "estudios-ingleses-semantica-y-pragmatica-i",
 							"code": "100551",
 							"name": "Semántica y Pragmática I",
@@ -6492,6 +6516,12 @@
 							"id": "estudios-ingleses-ultimas-literaturas-en-lengua-inglesa-3-asia-y-oceania",
 							"code": "100576",
 							"name": "Últimas Literaturas en Lengua Inglesa 3: Asia y Oceanía",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "estudios-ingleses-literatura-postcolonial-en-lengua-inglesa-asia-y-oceania",
+							"code": "269005",
+							"name": "Literatura Postcolonial en Lengua Inglesa: Asia y Oceanía",
 							"yearOfStudy": 4
 						}
 					]
@@ -6760,6 +6790,30 @@
 							"yearOfStudy": 2
 						},
 						{
+							"id": "filologia-hispanica-literatura-espanola-de-los-siglos-xviii-y-xix",
+							"code": "268012",
+							"name": "Literatura Española de los Siglos XVIII y XIX",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "filologia-hispanica-semantica-y-lexicologia",
+							"code": "268007",
+							"name": "Semántica y Lexicología",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "filologia-hispanica-historia-de-la-linguistica",
+							"code": "268008",
+							"name": "Historia de la Lingüística",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "filologia-hispanica-literatura-espanola-del-siglo-de-oro-poesia",
+							"code": "268013",
+							"name": "Literatura Española del Siglo de Oro: Poesía",
+							"yearOfStudy": 2
+						},
+						{
 							"id": "filologia-hispanica-idioma-moderno-iv-ingles",
 							"code": "100593",
 							"name": "Idioma Moderno IV (Inglés)",
@@ -6841,6 +6895,24 @@
 							"id": "filologia-hispanica-las-hablas-andaluzas-y-el-espanol-de-america",
 							"code": "100613",
 							"name": "Las Hablas Andaluzas y el Español de América",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "filologia-hispanica-literatura-espanola-medieval",
+							"code": "268014",
+							"name": "Literatura Española Medieval",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "filologia-hispanica-psicolinguistica-y-neurolinguistica",
+							"code": "268009",
+							"name": "Psicolingüística y Neurolingüística",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "filologia-hispanica-literatura-espanola-del-siglo-de-oro-prosa",
+							"code": "268015",
+							"name": "Literatura Española del Siglo de Oro: Prosa",
 							"yearOfStudy": 3
 						},
 						{
@@ -6932,6 +7004,50 @@
 							"code": "100616",
 							"name": "El Texto y las Series. Relaciones",
 							"yearOfStudy": 4
+						},
+						{
+							"id": "filologia-hispanica-trabajos-de-investigacion-en-literatura-hispanica",
+							"code": "268016",
+							"name": "Trabajos de Investigación en Literatura Hispánica",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "filologia-hispanica-literatura-hispanoamericana-el-texto-y-las-series",
+							"code": "268017",
+							"name": "Literatura Hispanoamericana: El Texto y las Series",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "filologia-hispanica-sociolinguistica-y-etnolinguistica",
+							"code": "268011",
+							"name": "Sociolingüística y Etnolingüística",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "filologia-hispanica-linguistica-aplicada-y-linguistica-computacional",
+							"code": "268010",
+							"name": "Lingüística Aplicada y Lingüística Computacional",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "filologia-hispanica-lexicografia-hispanica-y-nuevas-tecnologias",
+							"code": "268018",
+							"name": "Lexicografía Hispánica y Nuevas Tecnologías"
+						},
+						{
+							"id": "filologia-hispanica-textos-espanoles-de-los-siglos-xx-y-xxi",
+							"code": "268020",
+							"name": "Textos Españoles de los Siglos XX y XXI"
+						},
+						{
+							"id": "filologia-hispanica-teatro-espanol-texto-y-representacion",
+							"code": "268022",
+							"name": "Teatro Español: Texto y Representación"
+						},
+						{
+							"id": "filologia-hispanica-textos-espanoles-de-los-siglos-xviii-y-xix",
+							"code": "268021",
+							"name": "Textos Españoles de los Siglos XVIII y XIX"
 						}
 					]
 				},
@@ -7523,6 +7639,24 @@
 							"yearOfStudy": 3
 						},
 						{
+							"id": "historia-historia-de-america-i",
+							"code": "267003",
+							"name": "Historia de América I",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "historia-historia-de-america-ii",
+							"code": "267004",
+							"name": "Historia de América II",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "historia-tendencias-historiograficas-actuales",
+							"code": "267006",
+							"name": "Tendencias Historiográficas Actuales",
+							"yearOfStudy": 3
+						},
+						{
 							"id": "historia-practicas-laborales-en-empresas-e-instituciones",
 							"code": "100713",
 							"name": "Prácticas Laborales en Empresas e Instituciones",
@@ -7640,6 +7774,30 @@
 							"id": "historia-historia-social-de-la-edad-moderna",
 							"code": "102773",
 							"name": "Historia Social de la Edad Moderna",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "historia-gramatica-de-la-contemporaneidad-historia-de-las-ideas-y-de-los-conceptos",
+							"code": "267008",
+							"name": "Gramática de la Contemporaneidad: Historia de las Ideas y de los Conceptos",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "historia-vida-cotidiana-en-la-edad-media",
+							"code": "267007",
+							"name": "Vida Cotidiana en la Edad Media",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "historia-historia-de-la-iglesia-en-la-europa-moderna",
+							"code": "267010",
+							"name": "Historia de la Iglesia en la Europa Moderna",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "historia-genero-e-historia-del-mundo-contemporaneo",
+							"code": "267009",
+							"name": "Género e Historia del Mundo Contemporáneo",
 							"yearOfStudy": 4
 						}
 					]
@@ -8323,6 +8481,72 @@
 							"yearOfStudy": 2
 						},
 						{
+							"id": "traduccion-traductologia",
+							"code": "287002",
+							"name": "Traductología",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-introduccion-a-la-practica-de-la-traduccion-b-a-a-b-ingles",
+							"code": "287013",
+							"name": "Introducción a la Práctica de la Traducción B-A; A-B (Inglés)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-introduccion-a-la-practica-de-la-traduccion-b-a-a-b-frances",
+							"code": "287014",
+							"name": "Introducción a la Práctica de la Traducción B-A; A-B (Francés)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-tecnologias-de-la-traduccion-e-interpretacion",
+							"code": "287004",
+							"name": "Tecnologías de la Traducción e Interpretación",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-introduccion-a-la-practica-de-la-traduccion-c-a-a-c-ingles",
+							"code": "287015",
+							"name": "Introducción a la Práctica de la Traducción C-A; A-C (Inglés)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-introduccion-a-la-practica-de-la-traduccion-c-a-a-c-frances",
+							"code": "287016",
+							"name": "Introducción a la Práctica de la Traducción C-A; A-C (Francés)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-introduccion-a-la-practica-de-la-traduccion-c-a-a-c-aleman",
+							"code": "287017",
+							"name": "Introducción a la Práctica de la Traducción C-A; A-C (Alemán)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-introduccion-a-la-practica-de-la-traduccion-c-a-a-c-arabe",
+							"code": "287018",
+							"name": "Introducción a la Práctica de la Traducción C-A; A-C (Árabe)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-introduccion-a-la-practica-de-la-traduccion-c-a-a-c-italiano",
+							"code": "287019",
+							"name": "Introducción a la Práctica de la Traducción C-A; A-C (Italiano)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-traduccion-intercultural-de-la-lengua-b-ingles",
+							"code": "287020",
+							"name": "Traducción Intercultural de la Lengua B (Inglés)",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "traduccion-traduccion-intercultural-de-la-lengua-b-frances",
+							"code": "287021",
+							"name": "Traducción Intercultural de la Lengua B (Francés)",
+							"yearOfStudy": 2
+						},
+						{
 							"id": "traduccion-cultura-y-civilizacion-de-la-lengua-b-ingles",
 							"code": "101608",
 							"name": "Cultura y Civilización de la Lengua B (Inglés)",
@@ -8527,6 +8751,36 @@
 							"yearOfStudy": 3
 						},
 						{
+							"id": "traduccion-cultura-c-ingles",
+							"code": "287008",
+							"name": "Cultura C (Inglés)",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "traduccion-cultura-c-frances",
+							"code": "287009",
+							"name": "Cultura C (Francés)",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "traduccion-cultura-c-aleman",
+							"code": "287011",
+							"name": "Cultura C (Alemán)",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "traduccion-cultura-c-arabe",
+							"code": "287012",
+							"name": "Cultura C (Árabe)",
+							"yearOfStudy": 3
+						},
+						{
+							"id": "traduccion-cultura-c-italiano",
+							"code": "287010",
+							"name": "Cultura C (Italiano)",
+							"yearOfStudy": 3
+						},
+						{
 							"id": "traduccion-tecnicas-de-la-interpretacion-juridica-y-economica-de-la-lengua-b-ingles",
 							"code": "101654",
 							"name": "Técnicas de la Interpretación Jurídica y Económica de la Lengua B (Inglés)",
@@ -8644,6 +8898,60 @@
 							"id": "traduccion-traduccion-de-textos-publicitarios-turisticos-y-comerciales-lengua-b-frances",
 							"code": "101675",
 							"name": "Traducción de Textos Publicitarios, Turísticos y Comerciales Lengua B (Francés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-tecnicas-de-la-interpretacion-de-la-lengua-b-iii-ingles",
+							"code": "287034",
+							"name": "Técnicas de la Interpretación de la Lengua B III (Inglés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-tecnicas-de-la-interpretacion-de-la-lengua-b-iii-frances",
+							"code": "287035",
+							"name": "Técnicas de la Interpretación de la Lengua B III (Francés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-traduccion-audiovisual-de-la-lengua-b-ingles",
+							"code": "287022",
+							"name": "Traducción Audiovisual de la Lengua B (Inglés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-traduccion-audiovisual-de-la-lengua-b-frances",
+							"code": "287023",
+							"name": "Traducción Audiovisual de la Lengua B (Francés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-traduccion-biosanitaria-de-la-lengua-b-ingles",
+							"code": "287024",
+							"name": "Traducción Biosanitaria de la Lengua B (Inglés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-traduccion-biosanitaria-de-la-lengua-b-frances",
+							"code": "287025",
+							"name": "Traducción Biosanitaria de la Lengua B (Francés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-traduccion-agroalimentaria-de-la-lengua-b-ingles",
+							"code": "287026",
+							"name": "Traducción Agroalimentaria de la Lengua B (Inglés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-traduccion-agroalimentaria-de-la-lengua-b-frances",
+							"code": "287027",
+							"name": "Traducción Agroalimentaria de la Lengua B (Francés)",
+							"yearOfStudy": 4
+						},
+						{
+							"id": "traduccion-aspectos-profesionales-de-la-traduccion-e-interpretacion",
+							"code": "287005",
+							"name": "Aspectos Profesionales de la Traducción e Interpretación",
 							"yearOfStudy": 4
 						}
 					]
@@ -11661,6 +11969,12 @@
 							"yearOfStudy": 2
 						},
 						{
+							"id": "relaciones-laborales-contabilidad-aplicada-a-las-relaciones-laborales",
+							"code": "274001",
+							"name": "Contabilidad Aplicada a las Relaciones Laborales",
+							"yearOfStudy": 2
+						},
+						{
 							"id": "relaciones-laborales-derecho-de-la-seguridad-social-i",
 							"code": "100892",
 							"name": "Derecho de la Seguridad Social I",
@@ -11755,6 +12069,96 @@
 							"code": "100926",
 							"name": "Prácticas Externas",
 							"yearOfStudy": 4
+						},
+						{
+							"id": "relaciones-laborales-derecho-concursal",
+							"code": "100913",
+							"name": "Derecho Concursal"
+						},
+						{
+							"id": "relaciones-laborales-regimen-tributario-de-la-empresa",
+							"code": "100911",
+							"name": "Régimen Tributario de la Empresa"
+						},
+						{
+							"id": "relaciones-laborales-reestructuracion-de-empresas-y-relaciones-laborales",
+							"code": "100916",
+							"name": "Reestructuración de Empresas y Relaciones Laborales"
+						},
+						{
+							"id": "relaciones-laborales-habilidades-directivas-y-equipos-multidisciplinares",
+							"code": "100914",
+							"name": "Habilidades Directivas y Equipos Multidisciplinares"
+						},
+						{
+							"id": "relaciones-laborales-estructura-economica-y-del-mercado-de-trabajo-en-espana",
+							"code": "100920",
+							"name": "Estructura Económica y del Mercado de Trabajo en España"
+						},
+						{
+							"id": "relaciones-laborales-el-sistema-de-gestion-de-la-prl",
+							"code": "100924",
+							"name": "El Sistema de Gestión de la PRL"
+						},
+						{
+							"id": "relaciones-laborales-psicologia-de-la-salud-y-la-seguridad",
+							"code": "100922",
+							"name": "Psicología de la Salud y la Seguridad"
+						},
+						{
+							"id": "relaciones-laborales-analisis-de-riesgos-laborales",
+							"code": "100923",
+							"name": "Análisis de Riesgos Laborales"
+						},
+						{
+							"id": "relaciones-laborales-procesos-laborales-especiales",
+							"code": "100912",
+							"name": "Procesos Laborales Especiales"
+						},
+						{
+							"id": "relaciones-laborales-contabilidad-aplicada-a-las-pymes",
+							"code": "100909",
+							"name": "Contabilidad Aplicada a las Pymes"
+						},
+						{
+							"id": "relaciones-laborales-derechos-socio-laborales-de-los-trabajadores-inmigrantes",
+							"code": "100921",
+							"name": "Derechos Socio-Laborales de los Trabajadores Inmigrantes"
+						},
+						{
+							"id": "relaciones-laborales-derechos-fundamentales-genero-e-igualdad-en-las-relaciones-laborales",
+							"code": "100915",
+							"name": "Derechos Fundamentales, Género e Igualdad en las Relaciones Laborales"
+						},
+						{
+							"id": "relaciones-laborales-habilidades-de-comunicacion-y-resolucion-de-conflictos-interpersonales",
+							"code": "100917",
+							"name": "Habilidades de Comunicación y Resolución de Conflictos Interpersonales"
+						},
+						{
+							"id": "relaciones-laborales-creacion-de-empresas",
+							"code": "100918",
+							"name": "Creación de Empresas"
+						},
+						{
+							"id": "relaciones-laborales-derecho-de-sociedades",
+							"code": "100910",
+							"name": "Derecho de Sociedades"
+						},
+						{
+							"id": "relaciones-laborales-la-intervencion-administrativa-en-las-relaciones-laborales",
+							"code": "100919",
+							"name": "La Intervención Administrativa en las Relaciones Laborales"
+						},
+						{
+							"id": "relaciones-laborales-herramientas-informaticas-de-gestion-de-recursos-humanos",
+							"code": "100908",
+							"name": "Herramientas Informáticas de Gestión de Recursos Humanos"
+						},
+						{
+							"id": "relaciones-laborales-analisis-de-datos-por-ordenador",
+							"code": "100927",
+							"name": "Análisis de Datos por Ordenador"
 						}
 					]
 				},
@@ -11987,6 +12391,18 @@
 							"yearOfStudy": 2
 						},
 						{
+							"id": "turismo-difusion-e-interpretacion-del-patrimonio-historico-artistico",
+							"code": "288009",
+							"name": "Difusión e Interpretación del Patrimonio Histórico-Artístico",
+							"yearOfStudy": 2
+						},
+						{
+							"id": "turismo-gestion-financiera-de-proyectos-y-actividades-turisticas",
+							"code": "288003",
+							"name": "Gestión Financiera de Proyectos y Actividades Turísticas",
+							"yearOfStudy": 2
+						},
+						{
 							"id": "turismo-informatica-para-la-gestion-turistica",
 							"code": "101716",
 							"name": "Informática para la gestión turística",
@@ -12063,6 +12479,106 @@
 							"code": "101717",
 							"name": "Creación de empresas turísticas",
 							"yearOfStudy": 4
+						},
+						{
+							"id": "turismo-gestion-del-turismo-en-destinos-urbano-culturales",
+							"code": "101735",
+							"name": "Gestión del Turismo en Destinos Urbano-Culturales"
+						},
+						{
+							"id": "turismo-literatura-y-turismo",
+							"code": "101733",
+							"name": "Literatura y Turismo"
+						},
+						{
+							"id": "turismo-alimentacion-y-cultura",
+							"code": "101727",
+							"name": "Alimentación y Cultura"
+						},
+						{
+							"id": "turismo-direccion-estrategica-y-empresas-turisticas",
+							"code": "101729",
+							"name": "Dirección Estratégica y Empresas Turísticas"
+						},
+						{
+							"id": "turismo-habilidades-de-comunicacion",
+							"code": "101745",
+							"name": "Habilidades de Comunicación"
+						},
+						{
+							"id": "turismo-direccion-organizacion-y-promocion-del-turismo-de-ferias-congresos-e-incentivos",
+							"code": "101732",
+							"name": "Dirección, Organización y Promoción del Turismo de Ferias, Congresos e Incentivos"
+						},
+						{
+							"id": "turismo-normativa-sectorial-con-incidencia-en-las-actividades-turisticas",
+							"code": "101739",
+							"name": "Normativa Sectorial con Incidencia en las Actividades Turísticas"
+						},
+						{
+							"id": "turismo-legislacion-especifica-de-empresas-turisticas",
+							"code": "101730",
+							"name": "Legislación Específica de Empresas Turísticas"
+						},
+						{
+							"id": "turismo-legislacion-sanitaria-en-la-restauracion",
+							"code": "101731",
+							"name": "Legislación Sanitaria en la Restauración"
+						},
+						{
+							"id": "turismo-turismo-y-salud",
+							"code": "101738",
+							"name": "Turismo y Salud"
+						},
+						{
+							"id": "turismo-itinerarios-turisticos",
+							"code": "101734",
+							"name": "Itinerarios Turísticos"
+						},
+						{
+							"id": "turismo-turismo-sustentabilidad-y-desarrollo-rural",
+							"code": "101737",
+							"name": "Turismo, Sustentabilidad y Desarrollo Rural"
+						},
+						{
+							"id": "turismo-analisis-territorial-y-planificacion-del-turismo-en-andalucia",
+							"code": "101736",
+							"name": "Análisis Territorial y Planificación del Turismo en Andalucía"
+						},
+						{
+							"id": "turismo-gestion-del-patrimonio-arqueologico-como-recurso-turistico",
+							"code": "101741",
+							"name": "Gestión del Patrimonio Arqueológico como Recurso Turístico"
+						},
+						{
+							"id": "turismo-el-patrimonio-historico-y-su-puesta-en-valor-para-el-turismo",
+							"code": "101740",
+							"name": "El Patrimonio Histórico y su Puesta en Valor para el Turismo"
+						},
+						{
+							"id": "turismo-higiene-y-calidad-en-los-alimentos",
+							"code": "101728",
+							"name": "Higiene y Calidad en los Alimentos"
+						},
+						{
+							"id": "turismo-lengua-extranjera-italiano",
+							"code": "102276",
+							"name": "Lengua Extranjera: Italiano"
+						},
+						{
+							"id": "turismo-lengua-extranjera-frances-iii",
+							"code": "101742",
+							"name": "Lengua Extranjera: Francés III"
+						},
+						{
+							"id": "turismo-lengua-extranjera-aleman-iii",
+							"code": "101743",
+							"name": "Lengua Extranjera: Alemán III"
+						},
+						{
+							"id": "turismo-lengua-extranjera-ingles-iv",
+							"code": "101744",
+							"name": "Lengua Extranjera: Inglés IV"
 						}
 					]
 				},
@@ -12340,6 +12856,26 @@
 							"code": "101152",
 							"name": "Planificación y Gestión de Recursos Hídricos",
 							"yearOfStudy": 4
+						},
+						{
+							"id": "ingenieria-civil-ampliacion-de-caminos-y-aeropuertos",
+							"code": "278015",
+							"name": "Ampliación de Caminos y Aeropuertos"
+						},
+						{
+							"id": "ingenieria-civil-herramientas-informaticas-de-gestion-de-empresas",
+							"code": "101157",
+							"name": "Herramientas Informáticas de Gestión de Empresas"
+						},
+						{
+							"id": "ingenieria-civil-introduccion-a-la-mecanica-computacional-y-calculo-de-estructuras-por-ordenador",
+							"code": "101166",
+							"name": "Introducción a la Mecánica Computacional y Cálculo de Estructuras por Ordenador"
+						},
+						{
+							"id": "ingenieria-civil-practicas-externas",
+							"code": "101169",
+							"name": "Prácticas Externas"
 						}
 					]
 				},
