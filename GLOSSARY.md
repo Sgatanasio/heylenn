@@ -1,4 +1,4 @@
-# wuolalt
+# heylenn
 
 An open, ad-free collection of student-made notes and course content that anyone can search, preview and download.
 

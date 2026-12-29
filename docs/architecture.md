@@ -1,6 +1,6 @@
 # Architecture of the first version
 
-How the first version of wuolalt is built and run. What it includes is in issue #36. The terms are in `GLOSSARY.md`, and the contexts in `docs/context-map.md`.
+How the first version of heylenn is built and run. What it includes is in issue #36. The terms are in `GLOSSARY.md`, and the contexts in `docs/context-map.md`.
 
 ## Where it runs
 

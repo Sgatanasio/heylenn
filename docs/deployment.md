@@ -1,6 +1,6 @@
 # Deployment
 
-How wuolalt gets onto the laptop, and how to rebuild it from this repo and the age key. Why it runs this way is in `docs/architecture.md` and ADR-0010.
+How heylenn gets onto the laptop, and how to rebuild it from this repo and the age key. Why it runs this way is in `docs/architecture.md` and ADR-0010.
 
 ## Where things are
 
@@ -25,7 +25,7 @@ Do these in order. Rebuilding a dead laptop is the same, except that you restore
 3. Bootstrap Flux. The image controllers and the read-write key are what let it commit new image tags. Running it again on a working cluster is safe.
 
    ```sh
-   flux bootstrap github --owner=Sgatanasio --repository=wuolalt --branch=main \
+   flux bootstrap github --owner=Sgatanasio --repository=heylenn --branch=main \
      --path=deploy/clusters/server --personal \
      --components-extra=image-reflector-controller,image-automation-controller \
      --read-write-key

@@ -20,7 +20,7 @@ Alternativa open source a Wuolah para estudiantes de la Universidad de Córdoba:
 </div>
 
 > [!NOTE]
-> El proyecto se llamaba **wuolalt**, y ese nombre sigue en el paquete, la base de datos, la imagen de Docker y el clúster.
+> El proyecto se llamaba **wuolalt**, y ese nombre sigue en producción: la imagen de Docker, la base de datos, el bucket y el clúster.
 
 ## Qué ofrece
 

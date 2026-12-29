@@ -106,7 +106,7 @@ test('a file larger than the server takes is refused with the same message as an
 }) => {
 	// Larger than BODY_SIZE_LIMIT (60M), so the server refuses the request body itself. Playwright
 	// sends files this large only from disk.
-	const dir = await mkdtemp(path.join(tmpdir(), 'wuolalt-e2e-'));
+	const dir = await mkdtemp(path.join(tmpdir(), 'heylenn-e2e-'));
 	const file = path.join(dir, 'enorme.pdf');
 	await writeFile(file, Buffer.alloc(61 * 1024 * 1024));
 	try {

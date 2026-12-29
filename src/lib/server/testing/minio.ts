@@ -14,7 +14,7 @@ export interface TestBucket {
 	stop(): Promise<void>;
 }
 
-export async function startTestBucket(bucket = 'wuolalt-test'): Promise<TestBucket> {
+export async function startTestBucket(bucket = 'heylenn-test'): Promise<TestBucket> {
 	const container = await new MinioContainer(MINIO_IMAGE).start();
 	const settings = {
 		endpoint: container.getConnectionUrl(),

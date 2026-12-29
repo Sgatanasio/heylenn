@@ -1,6 +1,6 @@
 # How UCO structures degrees and subjects
 
-Research for [issue #2](https://github.com/Sgatanasio/wuolalt/issues/2). Universidad de Córdoba, Spain (uco.es). Sources read on 2026-12-12. Undergraduate degrees (*grados*) only.
+Research for [issue #2](https://github.com/Sgatanasio/heylenn/issues/2). Universidad de Córdoba, Spain (uco.es). Sources read on 2026-12-12. Undergraduate degrees (*grados*) only.
 
 ## Short answer
 

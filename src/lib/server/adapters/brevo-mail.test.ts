@@ -57,7 +57,7 @@ describe('the Brevo mail adapter', () => {
 		});
 		const mail = createBrevoMail({
 			apiKey: 'xkeysib-test',
-			sender: { email: 'no-responder@wuolalt.example', name: 'Heylenn' },
+			sender: { email: 'no-responder@heylenn.example', name: 'Heylenn' },
 			baseUrl: brevo.baseUrl
 		});
 
@@ -70,7 +70,7 @@ describe('the Brevo mail adapter', () => {
 		expect(request.headers['api-key']).toBe('xkeysib-test');
 		expect(request.headers['content-type']).toMatch(/^application\/json/);
 		expect(request.body).toEqual({
-			sender: { email: 'no-responder@wuolalt.example', name: 'Heylenn' },
+			sender: { email: 'no-responder@heylenn.example', name: 'Heylenn' },
 			to: [{ email: 'ana@uco.es' }],
 			subject: 'Tu código para entrar en Heylenn: 123456',
 			textContent: 'Tu código es 123456.'
@@ -85,7 +85,7 @@ describe('the Brevo mail adapter', () => {
 		});
 		const mail = createBrevoMail({
 			apiKey: 'xkeysib-test',
-			sender: { email: 'no-responder@wuolalt.example', name: 'Heylenn' },
+			sender: { email: 'no-responder@heylenn.example', name: 'Heylenn' },
 			baseUrl: brevo.baseUrl
 		});
 
@@ -100,7 +100,7 @@ describe('the Brevo mail adapter', () => {
 	it('fails when Brevo can not be reached', async () => {
 		const mail = createBrevoMail({
 			apiKey: 'xkeysib-test',
-			sender: { email: 'no-responder@wuolalt.example', name: 'Heylenn' },
+			sender: { email: 'no-responder@heylenn.example', name: 'Heylenn' },
 			baseUrl: 'http://127.0.0.1:1'
 		});
 
@@ -112,7 +112,7 @@ describe("erasing Brevo's logs for an address", () => {
 	function mailOn(baseUrl: string) {
 		return createBrevoMail({
 			apiKey: 'xkeysib-test',
-			sender: { email: 'no-responder@wuolalt.example', name: 'Heylenn' },
+			sender: { email: 'no-responder@heylenn.example', name: 'Heylenn' },
 			baseUrl
 		});
 	}
