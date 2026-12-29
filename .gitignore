@@ -32,3 +32,10 @@ playwright-report
 
 # Secrets before they are encrypted (docs/deployment.md)
 /deploy/**/secrets.yaml
+
+# Understand Anything
+.ua/
+
+# Claude Code (local only; .claude/skills is shared)
+.claude/worktrees/
+.claude/settings.local.json
