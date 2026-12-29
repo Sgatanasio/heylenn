@@ -20,4 +20,4 @@ configMapGenerator:
 images:
   # Flux rewrites this tag (deploy/image-automation). To hold a version, suspend the automation first.
   - name: ghcr.io/sgatanasio/wuolalt
-    newTag: main-41-bb544bd30ffa28a7b5093f8d92157d9958545d9f # {"$imagepolicy": "flux-system:wuolalt:tag"}
+    newTag: main-46-2aa4cb43ce2ee5df835066f90658d7742c12b39d # {"$imagepolicy": "flux-system:wuolalt:tag"}
