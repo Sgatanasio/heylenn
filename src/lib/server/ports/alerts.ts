@@ -6,7 +6,7 @@ export interface Alerts {
 	raise(code: string): Promise<void>;
 }
 
-/** Writes alerts to the log until the ntfy adapter exists. */
+/** Writes alerts to the log, for development and until ntfy is configured. */
 export const consoleAlerts: Alerts = {
 	raise(code) {
 		console.error(`alert: ${code}`);

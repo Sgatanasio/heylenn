@@ -35,6 +35,21 @@ export function createDocumentListing(db: Database) {
 			return rows.map(toPublishedDocument);
 		},
 
+		/**
+		 * Every Withdrawn Document, with whether its PDF may still be stored, for the fault check.
+		 */
+		async withdrawnDocuments(): Promise<{ id: string; withdrawnAt: Date; pdfStored: boolean }[]> {
+			const rows = await db.document.findMany({
+				where: { state: 'withdrawn' },
+				select: { id: true, withdrawnAt: true, fileKey: true }
+			});
+			return rows.map((row) => ({
+				id: row.id,
+				withdrawnAt: row.withdrawnAt!,
+				pdfStored: row.fileKey !== null
+			}));
+		},
+
 		/** The Documents this Contributor has Published, newest first. Withdrawn ones are gone. */
 		async documentsOf(contributorId: string): Promise<PublishedDocument[]> {
 			const rows = await db.document.findMany({

@@ -1,6 +1,9 @@
 // Checking a PDF before it is Published, and removing the fields that may name a real person.
 import { PDFDict, PDFDocument, PDFName } from 'pdf-lib';
 
+/** Where every Document's PDF is kept in the file store. */
+export const PDF_PREFIX = 'documents/';
+
 export const MAX_PDF_BYTES = 50 * 1024 * 1024;
 
 export type PdfRefusal = 'not-a-pdf' | 'too-large' | 'encrypted';

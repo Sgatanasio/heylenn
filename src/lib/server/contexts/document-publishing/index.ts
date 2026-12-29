@@ -12,6 +12,7 @@ export {
 } from './administration';
 export { createDocumentListing, type DocumentListing } from './listing';
 export { createNotifications, type NotificationsDependencies } from './notifications';
+export { createWithdrawalReplay, type WithdrawalReplay } from './replay';
 export {
 	createContributorPass,
 	type AccountSource,

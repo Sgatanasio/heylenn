@@ -8,6 +8,8 @@ resources:
   - postgres.yaml
   - web.yaml
   - worker.yaml
+  - backup.yaml
+  - restore.yaml
   - cloudflared.yaml
   - network-policies.yaml
 # Named with a hash of its content, so changing it restarts web and worker.

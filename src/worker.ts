@@ -1,8 +1,9 @@
 // Worker entry point: `node build/worker.js`. Runs a pass about every minute (ADR-0008).
 import { createDatabase } from './lib/server/db';
 import { systemClock } from './lib/server/ports/clock';
-import { consoleAlerts } from './lib/server/ports/alerts';
 import { createWorker } from './lib/server/worker';
+import { exitOnUncaughtError } from './lib/server/logging';
+import { alertsFromEnvironment } from './lib/server/adapters/ntfy-alerts';
 import { mailFromEnvironment } from './lib/server/adapters/mail-from-environment';
 import { createS3FileStore, s3SettingsFromEnvironment } from './lib/server/adapters/s3-file-store';
 
@@ -17,9 +18,11 @@ const worker = createWorker({
 	db,
 	files,
 	clock: systemClock,
-	alerts: consoleAlerts,
+	alerts: alertsFromEnvironment(),
 	mail: mailFromEnvironment(systemClock)
 });
+
+exitOnUncaughtError();
 
 let timer: NodeJS.Timeout | undefined;
 let stopping = false;

@@ -3,6 +3,7 @@
 import {
 	DeleteObjectCommand,
 	GetObjectCommand,
+	ListObjectsV2Command,
 	NoSuchKey,
 	PutObjectCommand,
 	S3Client
@@ -49,6 +50,20 @@ export function createS3FileStore(settings: S3Settings): FileStore {
 
 		async delete(key) {
 			await client.send(new DeleteObjectCommand({ Bucket, Key: key }));
+		},
+
+		async list(prefix) {
+			const keys: string[] = [];
+			let ContinuationToken: string | undefined;
+			do {
+				// A page holds 1000 keys at most.
+				const page = await client.send(
+					new ListObjectsV2Command({ Bucket, Prefix: prefix, ContinuationToken })
+				);
+				for (const { Key } of page.Contents ?? []) if (Key !== undefined) keys.push(Key);
+				ContinuationToken = page.IsTruncated ? page.NextContinuationToken : undefined;
+			} while (ContinuationToken);
+			return keys;
 		}
 	};
 }
@@ -69,7 +84,8 @@ export function s3SettingsFromEnvironment(env: NodeJS.ProcessEnv = process.env):
 	};
 }
 
-/** PDFs, and the erasure file, which is JSON. */
+/** PDFs, the erasure file, which is JSON, and backups. */
 function contentType(key: string): string {
-	return key.endsWith('.json') ? 'application/json' : 'application/pdf';
+	if (key.endsWith('.json')) return 'application/json';
+	return key.endsWith('.pdf') ? 'application/pdf' : 'application/octet-stream';
 }
