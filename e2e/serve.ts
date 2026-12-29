@@ -19,7 +19,7 @@ const minio = await new MinioContainer(MINIO_IMAGE).start();
 const s3 = {
 	S3_ENDPOINT: minio.getConnectionUrl(),
 	S3_REGION: 'us-east-1',
-	S3_BUCKET: 'wuolalt-e2e',
+	S3_BUCKET: 'heylenn-e2e',
 	S3_ACCESS_KEY_ID: minio.getUsername(),
 	S3_SECRET_ACCESS_KEY: minio.getPassword()
 };

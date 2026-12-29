@@ -102,7 +102,7 @@ describe('worker pass', () => {
 
 	it('raises an alert with no content when the database is unreachable', async () => {
 		const alerts = new FakeAlerts();
-		const unreachable = createDatabase('postgresql://wuolalt:wuolalt@127.0.0.1:1/wuolalt');
+		const unreachable = createDatabase('postgresql://heylenn:heylenn@127.0.0.1:1/heylenn');
 		const worker = createWorker({
 			db: unreachable,
 			files: new FakeFileStore(),

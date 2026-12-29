@@ -1,12 +1,12 @@
 # How can a UCO student be recognised?
 
-Research for [#3](https://github.com/Sgatanasio/wuolalt/issues/3). Sources read 2026-12-12. UCO is Universidad de Córdoba, Spain (uco.es).
+Research for [#3](https://github.com/Sgatanasio/heylenn/issues/3). Sources read 2026-12-12. UCO is Universidad de Córdoba, Spain (uco.es).
 
 ## Short answer
 
 - **Email can show a UCO account, not a student.** Students and staff share `@uco.es`. A confirmed address means "holds, or recently held, a UCO mailbox". Student accounts outlast enrolment by design, and graduates who join the Alumni programme are entitled to a UCO email account.
 - **University login could show a student, in principle.** UCO is an identity provider in SIR2, the Spanish academic federation run by RedIRIS. SIR2 recommends, but does not require, that universities send an affiliation attribute that can say "student".
-- **An independent project is not ruled out of SIR2, but it needs an organisation behind it.** Service providers need not be affiliated to RedIRIS. They do need legal capacity, a signed agreement and manual approval. No public source says whether UCO would then release its students' attributes to wuolalt.
+- **An independent project is not ruled out of SIR2, but it needs an organisation behind it.** Service providers need not be affiliated to RedIRIS. They do need legal capacity, a signed agreement and manual approval. No public source says whether UCO would then release its students' attributes to heylenn.
 
 Email confirmation is the only route found that needs nobody's permission.
 

@@ -1,6 +1,6 @@
 # Context map
 
-How wuolalt's domain is divided, and how the parts depend on each other. Terms are in `GLOSSARY.md`. A context is a boundary around a model and its language, not a service or a deployment.
+How heylenn's domain is divided, and how the parts depend on each other. Terms are in `GLOSSARY.md`. A context is a boundary around a model and its language, not a service or a deployment.
 
 ## Subdomains
 
@@ -80,7 +80,7 @@ Opening an account, blocking, unblocking, appointing an Administrator and downlo
 | A Document is Withdrawn | Its details are erased, and its link shows only that it was withdrawn | It leaves Discovery | Its PDF, preview, Download Count and marks are erased |
 | An account closes | The person can no longer act, their Public Name is free, and each Document's own page stops showing it | The name leaves Discovery | The marks they gave, and their link to their Documents, are erased |
 
-- **Every erasure is finished within 24 hours**, including Discovery's copies, which are erased and not just hidden. One that isn't is a fault that whoever runs wuolalt is told about.
+- **Every erasure is finished within 24 hours**, including Discovery's copies, which are erased and not just hidden. One that isn't is a fault that whoever runs heylenn is told about.
 - **Withdrawing and closing never wait** for another context to react. Until Discovery catches up, a freed Public Name may briefly appear on its former holder's Documents in search results.
 - **Withdrawn and closed always win.** A change may be noticed late, and nothing, including restoring a backup (ADR-0009), ever brings back a Document, a name or a mark. A mark given at the moment of withdrawal or closing is removed too. A Document Published as its Contributor's account closes stays Published with no Contributor.
 

@@ -4,6 +4,6 @@ export default defineConfig({
 	schema: 'prisma/schema.prisma',
 	migrations: { path: 'prisma/migrations' },
 	datasource: {
-		url: process.env.DATABASE_URL ?? 'postgresql://wuolalt:wuolalt@localhost:5432/wuolalt'
+		url: process.env.DATABASE_URL ?? 'postgresql://heylenn:heylenn@localhost:5432/heylenn'
 	}
 });

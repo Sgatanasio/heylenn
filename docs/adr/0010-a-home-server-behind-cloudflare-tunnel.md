@@ -1,4 +1,4 @@
-# wuolalt runs on a home server behind Cloudflare Tunnel
+# heylenn runs on a home server behind Cloudflare Tunnel
 
 The first version runs on k3s on a home laptop, because self-hosting and Kubernetes are a goal of the project in themselves, and the launch waits for them. The laptop's IPv4 address is shared, so visitors reach it through Cloudflare Tunnel. Cloudflare decrypts every request, so it is a processor of personal data, named in the privacy notice. Its cache is bypassed for the whole site, because a cached PDF would outlive its withdrawal.
 
