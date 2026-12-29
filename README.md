@@ -8,19 +8,19 @@
 
 Alternativa open source a Wuolah para estudiantes de la Universidad de Córdoba: sin anuncios y sin cuenta para leer.
 
-[![CI](https://github.com/Sgatanasio/wuolalt/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sgatanasio/wuolalt/actions/workflows/ci.yml)
+[![CI](https://github.com/Sgatanasio/heylenn/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Sgatanasio/heylenn/actions/workflows/ci.yml)
 [![Licencia: AGPL-3.0](https://img.shields.io/badge/licencia-AGPL--3.0-860029)](LICENSE)
 [![SvelteKit](https://img.shields.io/badge/SvelteKit-3-ff3e00?logo=svelte&logoColor=white)](https://svelte.dev)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169e1?logo=postgresql&logoColor=white)](https://www.postgresql.org)
 
-[**Visitar la web**](https://platumcini.xyz) · [Empezar](#empezar) · [Documentación](#documentación) · [Avisar de un error](https://github.com/Sgatanasio/wuolalt/issues/new)
+[**Visitar la web**](https://platumcini.xyz) · [Empezar](#empezar) · [Documentación](#documentación) · [Avisar de un error](https://github.com/Sgatanasio/heylenn/issues/new)
 
 <img src="docs/images/home.png" alt="Portada de Heylenn, con los grados de la Universidad de Córdoba como libros en una estantería" width="840">
 
 </div>
 
 > [!NOTE]
-> La web se llama **Heylenn**. El repositorio, la base de datos y el clúster conservan el nombre original, **wuolalt**.
+> El proyecto se llamaba **wuolalt**, y ese nombre sigue en el paquete, la base de datos, la imagen de Docker y el clúster.
 
 ## Qué ofrece
 
@@ -35,8 +35,8 @@ Alternativa open source a Wuolah para estudiantes de la Universidad de Córdoba:
 Necesitas [Node 26](https://nodejs.org), [pnpm 10](https://pnpm.io) y [Docker](https://www.docker.com).
 
 ```sh
-git clone https://github.com/Sgatanasio/wuolalt.git
-cd wuolalt
+git clone https://github.com/Sgatanasio/heylenn.git
+cd heylenn
 pnpm install
 cp .env.example .env
 docker compose up -d                      # PostgreSQL y MinIO
@@ -120,7 +120,7 @@ La documentación técnica está en inglés.
 
 ## Contribuir
 
-Los errores y las propuestas van en los [issues](https://github.com/Sgatanasio/wuolalt/issues). Si vas a hacer un cambio grande, abre uno antes para comentarlo.
+Los errores y las propuestas van en los [issues](https://github.com/Sgatanasio/heylenn/issues). Si vas a hacer un cambio grande, abre uno antes para comentarlo.
 
 Antes de abrir un pull request, pasa lo mismo que CI:
 
