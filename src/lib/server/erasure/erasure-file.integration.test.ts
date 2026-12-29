@@ -79,6 +79,7 @@ describe('the erasure file', () => {
 		const slowFiles: FileStore = {
 			stream: (key) => files.stream(key),
 			delete: (key) => files.delete(key),
+			list: (prefix) => files.list(prefix),
 			put: async (key, bytes) => {
 				await new Promise((resolve) => setTimeout(resolve, 20));
 				await files.put(key, bytes);

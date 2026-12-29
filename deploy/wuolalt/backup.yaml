@@ -1,0 +1,99 @@
+# Every hour, dumps the database to the bucket and deletes the old dumps (ADR-0009).
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: backup
+spec:
+  schedule: '0 * * * *'
+  # Said here so that Flux turns it back on after a restore (docs/deployment.md).
+  suspend: false
+  concurrencyPolicy: Forbid
+  # A run missed while the laptop slept or restarted starts as soon as it can.
+  startingDeadlineSeconds: 1800
+  successfulJobsHistoryLimit: 1
+  failedJobsHistoryLimit: 1
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      activeDeadlineSeconds: 900
+      # The pod's volume holds a copy of the dump until the pod goes, so it can't stay around.
+      ttlSecondsAfterFinished: 3600
+      template:
+        metadata:
+          labels:
+            app: backup
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          securityContext:
+            runAsNonRoot: true
+            seccompProfile:
+              type: RuntimeDefault
+          volumes:
+            - name: dump
+              emptyDir: {}
+          initContainers:
+            - name: dump
+              # The same image as postgres.yaml: pg_dump must not be older than the server.
+              image: postgres:17-alpine@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67
+              # A failure leaves no file, and the next container still deletes the old dumps and
+              # alerts the operator.
+              command:
+                - sh
+                - -c
+                - |
+                  # A new pod is refused for a moment, until the network policy knows its address.
+                  for _ in $(seq 30); do pg_isready --quiet && break; sleep 2; done
+                  pg_dump --format=custom --file=/backup/database.dump || rm -f /backup/database.dump
+              env:
+                - name: PGHOST
+                  value: postgres
+                - name: PGUSER
+                  value: wuolalt
+                - name: PGDATABASE
+                  value: wuolalt
+                - name: PGPASSWORD
+                  valueFrom:
+                    secretKeyRef:
+                      name: postgres
+                      key: POSTGRES_PASSWORD
+              securityContext:
+                runAsUser: 70
+                runAsGroup: 70
+                allowPrivilegeEscalation: false
+                capabilities:
+                  drop: [ALL]
+              volumeMounts: &dump
+                - name: dump
+                  mountPath: /backup
+              resources: &resources
+                requests:
+                  cpu: 50m
+                  memory: 128Mi
+                limits:
+                  memory: 512Mi
+          containers:
+            - name: store
+              image: ghcr.io/sgatanasio/wuolalt
+              command: [node, build/back-up.js, /backup/database.dump]
+              env:
+                - name: POSTGRES_PASSWORD
+                  valueFrom:
+                    secretKeyRef:
+                      name: postgres
+                      key: POSTGRES_PASSWORD
+                - name: DATABASE_URL
+                  value: postgresql://wuolalt:$(POSTGRES_PASSWORD)@postgres:5432/wuolalt
+              envFrom:
+                - configMapRef:
+                    name: wuolalt
+                - secretRef:
+                    name: wuolalt
+              securityContext:
+                runAsUser: 1000
+                runAsGroup: 1000
+                allowPrivilegeEscalation: false
+                capabilities:
+                  drop: [ALL]
+              volumeMounts: *dump
+              resources: *resources

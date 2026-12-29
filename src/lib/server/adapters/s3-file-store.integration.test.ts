@@ -19,3 +19,14 @@ it('stores a PDF unchanged, streams it back, and erases it for good', async () =
 	expect(await files.stream('documents/a.pdf')).toBeNull();
 	await files.delete('documents/a.pdf');
 });
+
+it('lists every file under a prefix, past the 1000 that one page holds', async () => {
+	const files = createS3FileStore(bucket);
+	const keys = Array.from({ length: 1001 }, (_, i) => `many/${String(i).padStart(4, '0')}.pdf`);
+	await files.put('other/a.pdf', new Uint8Array([1]));
+	for (let i = 0; i < keys.length; i += 50)
+		await Promise.all(keys.slice(i, i + 50).map((key) => files.put(key, new Uint8Array([1]))));
+
+	expect((await files.list('many/')).sort()).toEqual(keys);
+	expect(await files.list('none/')).toEqual([]);
+});

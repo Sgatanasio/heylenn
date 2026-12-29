@@ -22,7 +22,7 @@ spec:
             matchExpressions:
               - key: app
                 operator: In
-                values: [web, worker]
+                values: [web, worker, backup, restore]
       ports:
         - port: 5432
 ---

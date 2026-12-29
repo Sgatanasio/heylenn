@@ -1,0 +1,121 @@
+# Restores the database from a backup and erases again what was erased since (ADR-0009). It is
+# suspended and never runs by itself: it is a CronJob only so that Flux keeps its image current.
+# Start it by hand, with the site stopped: "Restoring a backup" in docs/deployment.md.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: restore
+spec:
+  schedule: '0 0 1 1 *'
+  suspend: true
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      activeDeadlineSeconds: 1800
+      # The pod's volume holds a copy of the dump until the pod goes, so it can't stay around.
+      ttlSecondsAfterFinished: 3600
+      template:
+        metadata:
+          labels:
+            app: restore
+        spec:
+          restartPolicy: Never
+          automountServiceAccountToken: false
+          securityContext:
+            runAsNonRoot: true
+            seccompProfile:
+              type: RuntimeDefault
+          volumes:
+            - name: dump
+              emptyDir: {}
+          initContainers:
+            - name: fetch
+              image: ghcr.io/sgatanasio/wuolalt
+              command: [node, build/fetch-backup.js, /backup/database.dump]
+              env:
+                # The backup to restore; the newest when there is no such ConfigMap.
+                - name: BACKUP_KEY
+                  valueFrom:
+                    configMapKeyRef:
+                      name: restore
+                      key: backup
+                      optional: true
+              envFrom: &settings
+                - configMapRef:
+                    name: wuolalt
+                - secretRef:
+                    name: wuolalt
+              securityContext: &app-user
+                runAsUser: 1000
+                runAsGroup: 1000
+                allowPrivilegeEscalation: false
+                capabilities:
+                  drop: [ALL]
+              volumeMounts: &dump
+                - name: dump
+                  mountPath: /backup
+              resources: &resources
+                requests:
+                  cpu: 50m
+                  memory: 128Mi
+                limits:
+                  memory: 512Mi
+            - name: restore
+              # The same image as postgres.yaml.
+              image: postgres:17-alpine@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67
+              # Restores beside the current database and only then replaces it, so a dump that
+              # can't be restored changes nothing. Only pg_restore's own lines are logged:
+              # PostgreSQL's details may quote rows.
+              command:
+                - sh
+                - -c
+                - |
+                  set -euo pipefail
+                  for _ in $(seq 30); do pg_isready --quiet && break; sleep 2; done
+                  dropdb --if-exists --force wuolalt_restored
+                  createdb wuolalt_restored
+                  pg_restore --exit-on-error --dbname=wuolalt_restored /backup/database.dump 2>&1 \
+                    | sed -n '/^pg_restore:/p'
+                  dropdb --if-exists --force wuolalt
+                  psql --quiet --dbname=postgres \
+                    --command='ALTER DATABASE wuolalt_restored RENAME TO wuolalt'
+              env:
+                - name: PGHOST
+                  value: postgres
+                - name: PGUSER
+                  value: wuolalt
+                - name: PGPASSWORD
+                  valueFrom:
+                    secretKeyRef:
+                      name: postgres
+                      key: POSTGRES_PASSWORD
+              securityContext:
+                runAsUser: 70
+                runAsGroup: 70
+                allowPrivilegeEscalation: false
+                capabilities:
+                  drop: [ALL]
+              volumeMounts: *dump
+              resources: *resources
+            # The backup may be from before the newest migration.
+            - name: migrate
+              image: ghcr.io/sgatanasio/wuolalt
+              command: [node_modules/.bin/prisma, migrate, deploy]
+              env: &database
+                - name: POSTGRES_PASSWORD
+                  valueFrom:
+                    secretKeyRef:
+                      name: postgres
+                      key: POSTGRES_PASSWORD
+                - name: DATABASE_URL
+                  value: postgresql://wuolalt:$(POSTGRES_PASSWORD)@postgres:5432/wuolalt
+              securityContext: *app-user
+          containers:
+            - name: replay
+              image: ghcr.io/sgatanasio/wuolalt
+              command: [node, build/replay-erasures.js]
+              env: *database
+              envFrom: *settings
+              securityContext: *app-user
+              resources: *resources

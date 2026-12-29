@@ -7,7 +7,7 @@ import type { AcademicCatalogue } from '../academic-catalogue';
 import { createCorrection } from './correction';
 import { createDocumentListing, toDocumentState } from './listing';
 import { checkAllDetails, isDocumentId, type DetailsRefusal, type DocumentType } from './details';
-import { preparePdf, type PdfRefusal } from './pdf';
+import { PDF_PREFIX, preparePdf, type PdfRefusal } from './pdf';
 import { finishErasures, withdrawDocument, type WithdrawResult } from './withdrawal';
 
 export interface DocumentPublishingDependencies {
@@ -87,7 +87,7 @@ export function createDocumentPublishing({
 			if (!prepared.ok) return prepared;
 
 			const id = randomUUID();
-			const fileKey = `documents/${id}.pdf`;
+			const fileKey = `${PDF_PREFIX}${id}.pdf`;
 			await files.put(fileKey, prepared.pdf);
 			try {
 				await db.document.create({

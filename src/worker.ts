@@ -7,8 +7,6 @@ import { alertsFromEnvironment } from './lib/server/adapters/ntfy-alerts';
 import { mailFromEnvironment } from './lib/server/adapters/mail-from-environment';
 import { createS3FileStore, s3SettingsFromEnvironment } from './lib/server/adapters/s3-file-store';
 
-exitOnUncaughtError();
-
 const url = process.env.DATABASE_URL;
 if (!url) throw new Error('DATABASE_URL is not set');
 
@@ -23,6 +21,8 @@ const worker = createWorker({
 	alerts: alertsFromEnvironment(),
 	mail: mailFromEnvironment(systemClock)
 });
+
+exitOnUncaughtError();
 
 let timer: NodeJS.Timeout | undefined;
 let stopping = false;

@@ -21,7 +21,10 @@ export function logFailure(what: string, error: unknown): void {
 	console.error(`${what} failed: ${describeFailure(error)}`);
 }
 
-/** Ends the process on an error nothing caught, as Node does, but without printing its message. */
+/**
+ * Ends the process on an error nothing caught, as Node does, but without printing its message.
+ * Call it once the settings are read: what is wrong with those should be printed.
+ */
 export function exitOnUncaughtError(): void {
 	// Node hands unhandled rejections to this event too.
 	process.on('uncaughtException', (error) => {

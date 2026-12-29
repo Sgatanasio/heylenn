@@ -88,4 +88,9 @@ export class FakeFileStore implements FileStore {
 		this.files.delete(key);
 		return Promise.resolve();
 	}
+
+	list(prefix: string): Promise<string[]> {
+		if (this.failing) return this.#unreachable();
+		return Promise.resolve([...this.files.keys()].filter((key) => key.startsWith(prefix)));
+	}
 }

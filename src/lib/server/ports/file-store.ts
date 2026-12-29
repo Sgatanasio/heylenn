@@ -5,4 +5,6 @@ export interface FileStore {
 	stream(key: string): Promise<ReadableStream<Uint8Array> | null>;
 	/** Erases the file. Erasing a file that isn't there is not an error. */
 	delete(key: string): Promise<void>;
+	/** The key of every file whose key starts with `prefix`. */
+	list(prefix: string): Promise<string[]>;
 }

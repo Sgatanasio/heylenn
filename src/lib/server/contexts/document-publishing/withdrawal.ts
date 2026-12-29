@@ -17,10 +17,11 @@ export type WithdrawalRefusal = 'not-found' | 'not-contributor' | 'already-withd
 export type WithdrawResult = { ok: true } | { ok: false; reason: WithdrawalRefusal };
 
 /**
- * Who is withdrawing: the Contributor, or an Administrator with a reason. Whoever builds an
- * Administrator's withdrawal has checked they are one.
+ * Who is withdrawing: the Contributor, an Administrator with a reason, or the replay after a
+ * restore. Whoever builds an Administrator's withdrawal has checked they are one.
  */
-export type Withdrawer = { contributorId: string } | { administratorId: string; reason: string };
+export type Withdrawer =
+	{ contributorId: string } | { administratorId: string; reason: string } | { replay: true };
 
 interface LockedDocument {
 	state: string;
