@@ -8,7 +8,7 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  schemas  = ["document_publishing", "academic_catalogue", "membership", "discovery"]
+  schemas  = ["document_publishing", "academic_catalogue", "membership", "discovery", "fault_check"]
 }
 
 // Membership
@@ -217,4 +217,23 @@ model PendingMessage {
   @@index([createdAt])
   @@map("pending_message")
   @@schema("document_publishing")
+}
+
+// The fault check (src/lib/server/fault-check), which is not a context
+
+/// An erasure that isn't finished yet: a Withdrawn Document that is still in Discovery or whose
+/// PDF is still stored, or a closed account's Public Name still on a Document in Discovery. The
+/// row goes once it is finished.
+model UnfinishedErasure {
+  /// document or public-name.
+  kind      String
+  /// The Document's identity.
+  id        String    @db.Uuid
+  since     DateTime  @db.Timestamptz(3)
+  /// When the operator was told that it is late.
+  alertedAt DateTime? @map("alerted_at") @db.Timestamptz(3)
+
+  @@id([kind, id])
+  @@map("unfinished_erasure")
+  @@schema("fault_check")
 }

@@ -30,6 +30,11 @@ export function createDiscovery({ db, catalogue, documents, members }: Discovery
 		async runPass(): Promise<void> {
 			await syncCatalogue(db, catalogue);
 			await syncDocuments(db, documents, members);
+		},
+
+		/** Which Documents the copy holds, each with the Public Name on it, for the fault check. */
+		async copiedDocuments(): Promise<{ id: string; contributor: string | null }[]> {
+			return await db.discoveryDocument.findMany({ select: { id: true, contributor: true } });
 		}
 	};
 }

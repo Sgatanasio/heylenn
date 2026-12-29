@@ -23,8 +23,11 @@ export class FakeClock implements Clock {
 
 export class FakeAlerts implements Alerts {
 	readonly raised: string[] = [];
+	/** While `true`, raising fails as if ntfy were down. */
+	failing = false;
 
 	raise(code: string): Promise<void> {
+		if (this.failing) return Promise.reject(new Error('ntfy is down'));
 		this.raised.push(code);
 		return Promise.resolve();
 	}

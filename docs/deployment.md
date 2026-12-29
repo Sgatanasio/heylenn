@@ -50,6 +50,7 @@ Do these in order. Rebuilding a dead laptop is the same, except that you restore
    Commit and merge to `main`. Until `secrets.sops.yaml` exists, Flux reports the `wuolalt` Kustomization as failed and deploys nothing.
 6. In Cloudflare, give the tunnel the public hostname with the service `http://web:80`, and add a Cache Rule that bypasses the cache for the whole hostname.
 7. Point an external uptime check at the site.
+8. Subscribe to the topic of `NTFY_URL` (in the secrets) in the ntfy app. Until `NTFY_URL` is set, alerts are only written to the worker's log.
 
 ## Checking it
 
@@ -71,6 +72,13 @@ curl -sI https://<domain>/ | grep -i cf-cache-status   # DYNAMIC or BYPASS, neve
 - **Hold or go back to a version**: `flux suspend image update wuolalt`, then set `newTag` in `deploy/wuolalt/kustomization.yaml` and merge. Going back doesn't undo migrations.
 
 The database is on the laptop's only disk. Until the backups (#50) exist, losing the disk loses it.
+
+## Alerts
+
+Each push is only a code. `kubectl -n wuolalt logs deploy/worker` says which step failed and with which error code, never with content.
+
+- `worker-pass-failed`: the worker's passes are failing. Sent once, then every 6 hours until one succeeds.
+- `late-erasure`: something Withdrawn or a closed account's name is still held after 24 hours. Sent once for each. `SELECT * FROM fault_check.unfinished_erasure` in the database gives the Documents' identities.
 
 ## How a merge is deployed
 
